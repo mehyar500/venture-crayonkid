@@ -187,7 +187,6 @@
     border-top:3px dashed #d1d5db; }
   footer a { color:#6b7280; }
 </style>
-<script src="https://mehyar.us/msrc.js?v=2" defer></script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -311,6 +310,7 @@
     <details><summary>Is the $6 really one-time?</summary><p style="margin-top:8px">Yes. Pay once, download the PDF, print it as many times as you like, forever. No subscription, no upsells.</p></details>
     <details><summary>What ages is it for?</summary><p style="margin-top:8px">Best for ages 3–8. Use the detail level picker: Simple gives big bold outlines for ages 3–5, Detailed gives intricate patterns for ages 6+.</p></details>
     <details><summary>Can I make one for each of my kids?</summary><p style="margin-top:8px">Absolutely — each book is personalized with one name. Siblings each get their own starring role. 🌟</p></details>
+    <details><summary>What should I look for in a personalized coloring book?</summary><p style="margin-top:8px">A real preview before you pay, the child's name woven through every page (not just the cover), and a print file that stays crisp at home. We wrote up the full checklist in our guide to <a href="/best-personalized-coloring-book-2027/">the best personalized coloring book</a> — including how Crayon Kid stacks up.</p></details>
   </div>
 </section>
 </main>
@@ -319,9 +319,10 @@
   <div class="wrap">
     <nav aria-label="Footer">
       <a href="https://mehyar.us/apps">Our apps</a> ·
+      <a href="/best-personalized-coloring-book-2027/">Best personalized coloring book</a> ·
       <a href="mailto:info@mehyar.us">Contact</a> ·
-      <a href="/privacy.html">Privacy</a> ·
-      <a href="/terms.html">Terms</a>
+      <a href="/privacy">Privacy</a> ·
+      <a href="/terms">Terms</a>
     </nav>
     <p>Made with 🖍️ by <a href="https://mehyar.us">MehyarSoft</a> · Crayon Kid — the AI personalized coloring book for kids</p>
   </div>
@@ -532,5 +533,44 @@ async function checkout() {
   }
 }
 </script>
+<!-- MehyarSoft cookie consent v1 — vanilla JS, no dependencies (~2.2KB).
+     Set MS_COOKIE_PRIVACY_URL per site before including. Stores choice in
+     localStorage as ms_cookie_consent=accepted|declined. Best-effort
+     dataLayer push for future GTM Consent Mode gating; does not gate
+     hardcoded GTM (follow-up). Never throws: wrapped in try/catch. -->
+<script>
+(function(){try{
+var KEY='ms_cookie_consent',PRIV=('https://mehyar.us/privacy-policy/'||'/privacy-policy/');
+var v=null;try{v=localStorage.getItem(KEY);}catch(e){}
+if(v==='accepted'||v==='declined')return;
+function set(c){try{localStorage.setItem(KEY,c);}catch(e){}
+ try{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'cookie_consent',consent:c});}catch(e){}}
+var b=document.createElement('div');
+b.id='ms-cookie-bar';
+b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookie consent');
+b.innerHTML='<style>'
++'#ms-cookie-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;'
++'background:#111827;color:#f9fafb;border:1px solid #374151;border-radius:12px;'
++'padding:12px 14px;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;'
++'box-shadow:0 8px 30px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center;flex-wrap:wrap}'
++'#ms-cookie-bar p{margin:0;flex:1 1 220px;font-size:13px}'
++'#ms-cookie-bar a{color:#93c5fd;text-decoration:underline}'
++'#ms-cookie-bar button{border:0;border-radius:8px;padding:8px 16px;font-size:13px;font-weight:600;cursor:pointer}'
++'#ms-ok{background:#22c55e;color:#052e12}#ms-no{background:#374151;color:#f9fafb}'
++'@media(min-width:640px){#ms-cookie-bar{left:auto;right:20px;bottom:20px;max-width:420px}}'
++'</style>'
++'<p>We use cookies to improve your experience and analyze traffic. '
++'<a href="'+PRIV+'" rel="noopener">Privacy policy</a></p>'
++'<button id="ms-ok" type="button">Accept</button>'
++'<button id="ms-no" type="button">Decline</button>';
+document.body.appendChild(b);
+function done(c){set(c);b.remove();}
+b.querySelector('#ms-ok').addEventListener('click',function(){done('accepted');});
+b.querySelector('#ms-no').addEventListener('click',function(){done('declined');});
+window.msCookieConsent={choice:function(){try{return localStorage.getItem(KEY);}catch(e){return null;}},
+reset:function(){try{localStorage.removeItem(KEY);}catch(e){}location.reload();}};
+}catch(e){}})();
+</script>
+
 </body>
 </html>
